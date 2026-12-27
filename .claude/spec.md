@@ -159,7 +159,7 @@ horizontal en ningún ancho intermedio.
 
 ## 6. Metadatos y previsualización
 
-- `<title>`: «MÁS HATS — Experiencias a medida para empresas».
+- `<title>`: «MÁS HATS — Experiencias para eventos» (cambio 2026-12-27).
 - `description`: la bajada del hero.
 - OG completo y `twitter:card = summary_large_image`. `og:image` de 1200×630,
   generada en el build a partir del recorte de la foto del hero, con el titular

@@ -20,6 +20,10 @@ describe("experiencia · datos del brief", () => {
     expect(texto).not.toMatch(/Desde 8|mínimo de 8|8 personas/);
   });
 
+  test("la vista previa del link habla de eventos (2026-12-27)", () => {
+    expect(experiencia.meta.titulo).toBe("MÁS HATS — Experiencias para eventos");
+  });
+
   test("el copy del hero es el del brief", () => {
     expect(experiencia.hero.eyebrow).toBe("Experiencias a medida para empresas");
     expect(experiencia.hero.titular).toBe("Un sombrero que dice quién sos.");
