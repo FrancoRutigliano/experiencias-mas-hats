@@ -122,7 +122,7 @@ export interface Experiencia {
 
 export const experiencia: Experiencia = deepFreeze({
   meta: {
-    titulo: "MÁS HATS — Experiencias a medida para empresas",
+    titulo: "MÁS HATS — Experiencias para eventos",
     descripcion:
       "Dos horas, un sombrero diseñado y armado por cada participante, y todo el " +
       "material puesto por nosotras. Llevamos la experiencia completa a tu espacio, " +
